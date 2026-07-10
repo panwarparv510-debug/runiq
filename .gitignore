@@ -1,0 +1,28 @@
+# RunIQ — gitignore
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/scratch/
+backend/*.pyc
+backend/.env
+
+# Database (stays local, re-imported after deploy)
+backend/fitness.db
+
+# Health data exports (personal data, never commit)
+*.json
+apple_health_export/
+*.csv
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
